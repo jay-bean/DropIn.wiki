@@ -53,7 +53,7 @@
 ### Add Skate Park
 * As a logged in user, I can add a skate park to the site.
     * When I am on the home page, an add park button will be clearly laid out in the navigation.
-        * Once clicked it will take me to a new skate park form where I will be able to enter the skate park name, description, location, and up to ten photos.
+        * Once clicked it will take me to a new skate park form where I will be able to enter the skate park name, description, location, up to ten photos, and can add any of the descriptors(tags) that match the park.
             * I would like the site to redirect me to the skate park page upon successful completion.
         * When I enter invalid data on the skate park form:
             * I would like the site to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
