@@ -24,3 +24,12 @@
 * As an unregistered and unauthorized user, I would like an easy to find and clear button on both the ``/sign-up`` and ``/log-in`` pages as well as the navigation bar to allow me to visit the site as a guest without signing up or logging in.
     * I can click on the Demo User button to log me in and allow me to view pages and I will be able to submit posts.
         * So that I can view the site's features and functionality without needing to stop and enter credentials.
+
+### Log out
+* As a logged in user, I want to log out via an easy to find log out button on the navigation bar.
+    * While on any page of the site:
+        * I can log out of my account and be redirected to the home page.
+            * So that I can easily log out to keep my information secure.
+
+
+
