@@ -59,10 +59,10 @@
             * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
                 * So that I can try again without needing to refill inputs that already contain valid data.
 
-#### Edit Review
+### Edit Review
 * As a logged in user, I want to be able to edit my reviews.
-    * When I am on my profile page there will be a reviews tab, when I click that it will take me to all of my reviews.
-        * From here there will be a clearly laid out edit button next to each review.
+    * When I am on my profile page there will be a reviews tab, when I click the tab it will take me to all of my reviews.
+        * From here a clearly laid out edit button will be next to each review.
             * Once clicked an edit review form will populate with my old information, which I can now change.
             * I would like the site to add my changed review to the page upon successful submission. 
         * When I enter invalid data on the edit review form:
@@ -75,8 +75,17 @@
                 * I would like the site to add my changed review to the page upon successful submission. 
             * When I enter invalid data on the edit review form:
                 * I would like the site to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
-                    * So that I can try again without needing to refill inputs that already contain valid data.    
-        
+                    * So that I can try again without needing to refill inputs that already contain valid data. 
+
+### Delete Reviews   
+* As a logged in user, I want to be able to delete my reviews.
+    * When I am on my profile page there will be a reviews tab, when I click the tab it will take me to all of my reviews.
+        * From here a clearly laid out delete button will be next to each review.
+            * Once clicked it will delete my review and the page will reflect that.
+    * When I am on a single skate park page I want to be able to delete my review on this particular skate park.
+        * If I can find my review (recent review or maybe not a lot of reviews yet on said park) I can delete my review on this page.
+        * If it is my review a clearly laid out delete button will be next to my review.
+            * Once clicked it will delete my review and the page will reflect that.         
 
 # Favorites
 
