@@ -1,5 +1,7 @@
 # User Stories
 
+# Users
+
 ### Sign up
 * As an unregistered and unauthorized user, I want to be able to sign up for the website via a sign-up form.
     * When I'm on the ``/sign-up`` page:
@@ -30,6 +32,41 @@
     * While on any page of the site:
         * I can log out of my account and be redirected to the home page.
             * So that I can easily log out to keep my information secure.
+
+### Edit Profile
+* As a logged in and authorized user, I want to edit my profile via an easy to find edit button while on my ``/profile`` page.
+* When I click edit, I'm presented with an edit profile form
+    * There I can change my first and last name, email, password, location and profile picture
+        * So that I can easily update my profile anytime
+
+# Skate Parks
+
+
+
+
+# Favorites
+
+### View Favorites
+* As a logged un user, I want to be able to view my favorited skate parks.
+    * When I am on my profile page I can view all of my favorited skate parks through a favorites tab.
+
+### Add Favorites        
+* As a logged in user, I can add a skate park to my favorites list.
+    * When I am on a ``/skateparks/:id`` single skate park page:
+        * A heart button will be clearly shown
+            * If the heart is only outlined and I click it, the skate park will then be added to my favorites and the heart will fill in color.
+    * When I am on the ``/skateparks`` all skate parks page:
+        * Each skate park listed will have a heart button in the right hand corner 
+            * If the heart is only outlined and I click it, the skate park will then be added to my favorites and the heart will fill in color.
+
+### Delete Favorites
+ * As a logged in user, I can delete a skate park from my favorites list.
+    * When I am on a ``/skateparks/:id`` single skate park page:
+        * A heart button will be clearly shown
+            * If the heart is fully colored in and I click it, the skate park will be removed from the favorites and the heart will revert back to outline only.
+    * When I am on the ``/skateparks`` all skate parks page:
+        * Each skate park listed will have a heart button in the right hand corner 
+            * If the heart is fully colored in and I click it, the skate park will be removed from the favorites and the heart will revert back to outline only.
 
 
 
