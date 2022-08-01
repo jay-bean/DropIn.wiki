@@ -49,6 +49,7 @@
     * When I am on the home page there will be options to click from that will filter out skate parks based on specific tags.
         * There will be a search by drop down in the navigation bar which will allow me to pick filter words to find the right skate park.
         * This feature will also be on the all skate parks page.
+    * I will also be able to view it's location on a map on the single skate park page. That way I can view it in real life too!
 
 ### Add Skate Park
 * As a logged in user, I can add a skate park to the site.
