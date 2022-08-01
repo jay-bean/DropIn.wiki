@@ -70,12 +70,12 @@
                 * So that I can try again without needing to refill inputs that already contain valid data.
     * When I am on a single skate park page I want to be able to edit my review on this particular skate park.
         * If I can find my review (recent or maybe not a lot of reviews yet on said park) I can edit my review on this page.
-            * If it is my review a clearly laid out edit button will be next to my review.
-                * Once clicked an edit review form will populate with my old information, which I can now change.
-                    * I would like the site to add my changed review to the page upon successful submission. 
-                * When I enter invalid data on the edit review form:
-                    * I would like the site to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
-                        * So that I can try again without needing to refill inputs that already contain valid data.    
+        * If it is my review a clearly laid out edit button will be next to my review.
+            * Once clicked an edit review form will populate with my old information, which I can now change.
+                * I would like the site to add my changed review to the page upon successful submission. 
+            * When I enter invalid data on the edit review form:
+                * I would like the site to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
+                    * So that I can try again without needing to refill inputs that already contain valid data.    
         
 
 # Favorites
