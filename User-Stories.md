@@ -9,3 +9,18 @@
     * When I enter invalid data on the sign-up form:
         * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
         * So that I can try again without needing to refill forms I entered valid data into.
+
+### Log in
+* As a registered and unauthorized user, I want to be able to log in to the website via a log-in form.
+    * When I'm on the ``/log-in`` page:
+        * I would like to be able to enter my email and password on a clearly laid out form.
+        * I would like the website to log me in upon successful completion of the form.
+            * So that I can seamlessly access the site's functionality
+    * When I enter invalid data on the log-in form:
+        * I would like the website to inform me of the validations I failed to pass, and repopulate the form with my valid entries (except my password).
+            * So that I can try again without needing to refill inputs with valid data.
+
+### Demo user
+* As an unregistered and unauthorized user, I would like an easy to find and clear button on both the ``/sign-up`` and ``/log-in`` pages as well as the navigation bar to allow me to visit the site as a guest without signing up or logging in.
+    * I can click on the Demo User button to log me in and allow me to view pages and I will be able to submit posts.
+        * So that I can view the site's features and functionality without needing to stop and enter credentials.
