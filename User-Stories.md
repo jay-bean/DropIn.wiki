@@ -40,6 +40,41 @@
 
 # Skate Parks
 
+### View Skate Parks
+* As a logged in or logged out user, I can view all the skate parks.
+    * When I am on the home page an explore button will be located in the left hand corner of the navigation bar 
+        * Once clicked it will take me to the all skate parks page.
+        * From here I can click on a skate park card which will take me to the single skate park page.
+    * On the home page I can also use the search bar to find a skate park by name.
+    * When I am on the home page there will be options to click from that will filter out skate parks based on specific tags.
+        * There will be a search by drop down in the navigation bar which will allow me to pick filter words to find the right skate park.
+        * This feature will also be on the all skate parks page.
+
+### Add Skate Park
+* As a logged in user, I can add a skate park to the site.
+    * When I am on the home page, an add park button will be clearly laid out in the navigation.
+        * Once clicked it will take me to a new skate park form where I will be able to enter the skate park name, description, and location.
+            * I would like the site to redirect me to the skate park page upon successful completion.
+        * When I enter invalid data on the skate park form:
+            * I would like the site to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
+        * So that I can try again without needing to refill inputs that already contain valid data.
+
+### Edit Skate Park
+* As a logged in user, I can edit a skate park that I created.
+    * When I am on my profile page, a skatepark tab when clicked will take me to all of the parks I have added to the site.
+        * From here I can view all of my parks which will have a clearly laid out edit button next to them.
+        * Once clicked it will take me to an edit skate park form which will persist my original data, which I can now change.
+            * I would like the site reflect my changes upon successful submission.
+        * When I enter invalid data on the edit form:
+            * I would like the site to inform me of the validations I failed to pass, and repopulate the form with my valid entries.
+        * So that I can try again without needing to refill inputs that already contain valid data.
+
+### Delete Skate Park
+* As a logged in user, I can delete a skate park that I have created.
+    * When I am on my profile page, a skatepark tab when clicked will take me to all of the parks I have added to the site.
+        * From here I can view all of my parks which will have a clearly laid out delete button next to them.
+        * Once clicked it will prompt me to make sure I want to delete the park and then it will delete the park.
+            * I would like the site reflect my changes.
 
 # Reviews
 
