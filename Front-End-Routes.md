@@ -20,7 +20,7 @@
 ``/skateparks``
 
 ### Filtered skate parks
-``/skateparks/tag/:tagName``
+``/skateparks/tag/:tagType``
 
 ### Single skate park/ Edit skate park form
 ``/skateparks/:id``
