@@ -18,6 +18,11 @@ store = {
     id: {
       favoriteData
       }
+  },
+  tags: {
+    id: {
+      tagsData
+    } 
   }
 }
 ```
