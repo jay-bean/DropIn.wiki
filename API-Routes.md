@@ -18,7 +18,7 @@
 
 * GET `` /skateparks ``
 * GET `` /skateparks/:id ``
-* POST `` /skateparks``
+* POST `` /skateparks ``
 * PUT `` /skateparks/:id ``
 * DELETE `` /skateparks/:id ``
 
