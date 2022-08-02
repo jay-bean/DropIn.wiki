@@ -5,8 +5,8 @@ store = {
   session: {},
   skateparks: {
     id: {
-        skateparkData
-        images: [image array]
+      skateparkData
+      images: [image array]
       }
   },
   reviews:{
@@ -14,9 +14,9 @@ store = {
       reviewData
         }
   },
-  bookings: {
-      bookingId: {
-          bookingData
+  favorites: {
+    id: {
+      favoriteData
       }
   }
 }
