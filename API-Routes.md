@@ -39,4 +39,4 @@
 
 * GET `` /tagsparkjoin ``
 * POST `` /tagsparkjoin ``
-* DELETE `` /tagsparkjoin ``
+* DELETE `` /tagsparkjoin/:id ``
